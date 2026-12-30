@@ -1,0 +1,19 @@
+{
+ "form": 1,
+ "stand": "20261230-1441-d796",
+ "x": "vAJ6rtFvOCVhmx-7D6CPYkLalVyAO6V3C-QZCasnmWA",
+ "y": "7V6Eo18mIYay_cgNnViZ9SCjh7qAZwRX3SQ768B3BFI",
+ "salz": "odVuAYYDHOu4cTaoANIsLA",
+ "runden": 600000,
+ "e": {
+  "x": "OCIii4X-fo_dqDwWpZmSdmvker4cAaMXeZMTi0TRJ6c",
+  "y": "voPqw1aYKG4jTAX4EN0-fQUGDrDtsjbUZGR_xzBP-ZA"
+ },
+ "hs": "WiY9R9YIv9YYR9Oktn7IpvTxc0EdXbTiVTnkrLQbHSw",
+ "iv": "WwyidZJYHx8OmzB9",
+ "ck": "Jcnr7P1uXUQ2NKhX8xBge8i8rv7WxiJMFMnDsu3UIrSZyj2GQzAlHtJay5MXq5rH",
+ "liste": {
+  "d": "56e86b3187d9f75fdfe07fa0.bin",
+  "iv": "f9CEoTHpjdF1QKlt"
+ }
+}

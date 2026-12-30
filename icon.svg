@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Van-Bus">
+  <rect width="512" height="512" rx="96" fill="#15171a"/>
+  <path d="M96 256h320" stroke="#4fd1a5" stroke-width="28" stroke-linecap="round"/>
+  <g stroke="#4fd1a5" stroke-width="20" stroke-linecap="round"><path d="M160 256v-84M256 256v84M352 256v-84"/></g>
+  <rect x="116" y="96" width="88" height="88" rx="18" fill="#ffc56b"/>
+  <rect x="212" y="328" width="88" height="88" rx="18" fill="#e9e6df"/>
+  <rect x="308" y="96" width="88" height="88" rx="18" fill="#ffc56b"/>
+</svg>
